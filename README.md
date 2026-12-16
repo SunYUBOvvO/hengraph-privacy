@@ -1,49 +1,21 @@
-# 衡绘 Hengraph — 官方隐私与支持站点
+# 衡绘 Hengraph · 隐私与支持
 
-本仓库是 **衡绘 Hengraph**（HarmonyOS 科学数据分析与可视化应用，包名 `com.sunyubo.sciviz`）的官方公开文档站点，
-仅用于发布应用上架所需的隐私文档与支持信息。
+衡绘是面向 HarmonyOS 手机和平板的本地绘图分析工具，包名为 `com.sunyubo.sciviz`。本网站提供 1.2.0 的功能指南、隐私政策和帮助信息。
 
-## 页面
-
-| 路径 | 内容 |
+| 页面 | 内容 |
 | --- | --- |
-| `/` | 首页：产品定位与能力概览 |
-| `/privacy/` | 隐私政策（15 节，基于当前版本源码审计） |
-| `/rights/` | 隐私权利：查看、删除与删除范围说明 |
-| `/contact/` | 联系与支持 |
+| [首页](index.html) | Excel 和 CSV 快速入门、图表导出、AI 提示词与材料选择 |
+| [隐私政策](privacy/index.html) | 政策 1.3，共 14 节，修订于 2026 年 12 月 16 日 |
+| [历史政策](privacy/v1.2/index.html) | 保留隐私政策 1.2 的原文 |
+| [隐私权利](rights/index.html) | 查看与删除项目、管理图表外观和导出副本 |
+| [联系与支持](contact/index.html) | 文件要求、常见问题、应用市场反馈指引和支持邮箱 |
 
-## 结构
+## 站点结构
 
-```text
-.
-├── index.html
-├── privacy/index.html
-├── rights/index.html
-├── contact/index.html
-├── assets/style.css
-├── README.md
-└── .nojekyll
-```
+站点使用静态 HTML、共享的 `assets/style.css` 和首页内嵌的 SVG 示意图。各页使用相对链接，不使用脚本、外部字体或统计组件。
 
-纯静态 HTML + CSS，无框架、无构建步骤、无 JavaScript、无外部字体、无统计脚本。
-所有链接均为相对路径，可直接在 GitHub Pages 的项目子路径下工作。
+在仓库根目录运行 `python -m http.server 8000 --bind 127.0.0.1`，访问 [本地预览](http://127.0.0.1:8000/)。GitHub Pages 使用 `main` 分支根目录发布，保留 `.nojekyll`。
 
-## 本地预览
+## 文档维护
 
-```bash
-python -m http.server 8000
-# 打开 http://localhost:8000/
-```
-
-## 部署
-
-GitHub Pages → Settings → Pages → Source: *Deploy from a branch* → Branch: `main` / `/ (root)`。
-
-## 内容边界
-
-本仓库**不包含**衡绘应用的源代码、签名材料、证书、密钥、用户数据集或调试日志。
-站点内容只涉及公开的产品说明与隐私文档。
-
-## 联系
-
-支持邮箱见 `/contact/` 页面。
+公开政策正文与应用内相应版本一致，政策版本独立于应用版本。历史文本留在原政策对应的归档目录中。反馈方式见[联系与支持](contact/index.html)。

@@ -3,15 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>隐私权利 — 衡绘 Hengraph</title>
-<meta name="description" content="衡绘 Hengraph 隐私权利说明：如何查看本地项目、如何删除单个项目、删除覆盖范围、源文件与已导出文件的处理方式，以及联系开发者的渠道。">
+<title>隐私权利 · 衡绘 Hengraph</title>
+<meta name="description" content="如何查看、修改和删除本地项目、恢复图表外观，以及分别管理原始文件、导出图片、提示词和系统备份。">
 <meta name="theme-color" content="#0e6e6a">
-<meta name="robots" content="index, follow">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">跳至主要内容</a>
-
 <header class="site">
   <div class="bar">
     <a class="brand" href="../">
@@ -29,135 +27,73 @@
 </header>
 
 <main id="main">
-
   <div class="pagehead">
     <div class="doc">
       <h1>隐私权利</h1>
-      <div class="meta">
-        <span>适用应用：<b>衡绘 Hengraph 0.2.2</b></span>
-        <span>页面更新：<b><time datetime="2026-10-21">2026-10-21</time></b></span>
-      </div>
+      <p>查看、修改和删除衡绘中的数据</p>
+      <div class="meta"><span>适用版本 <b>1.2.0</b></span><a href="../privacy/">阅读隐私政策</a></div>
     </div>
   </div>
 
   <div class="doc">
-
     <div class="callout">
-      <p><strong>你的数据在你手上。</strong>衡绘没有账号、没有云端、没有后台。因此你的隐私权利不通过“提交工单”实现，
-      而是直接在应用内完成：查看项目、逐个删除、卸载清除。本页说明每一步的确切路径与影响范围。</p>
+      <p><strong>先分清要删除的是哪一份。</strong>导入前的文件、衡绘中保存的项目和你另存的图片是不同的副本。删除一个 CSV 项目，不会删除原文件和已经导出的图片。</p>
     </div>
 
     <div class="legal">
-
-      <section>
-        <h2><span class="idx">01</span>查看本地保存的项目</h2>
-        <p><strong>路径：</strong>首页“最近项目”区域 → “查看全部 ›”；或底部导航栏“项目”标签。</p>
-        <ul>
-          <li>列表按保存时间展示每个项目的摘要信息（项目名称、保存时间、数据规模）。</li>
-          <li>项目卡片右侧的“⋯”菜单提供三项操作：<strong>打开</strong>、<strong>重命名</strong>、<strong>删除</strong>。</li>
-          <li>“我的”标签下另有一个“我的数据”区块，显示本应用保存的项目数量与占用空间合计（仅统计本应用保存的项目文件）。</li>
-        </ul>
-        <p>衡绘不会在应用内展示或管理你设备上其他位置的文件。</p>
+      <section id="files">
+        <h2>原始表格和 Excel 预览</h2>
+        <p>衡绘只读取你在系统文件选择器中选中的文件，不修改原表。要更正数值，请在原文件中修改并保存，然后重新导入。要删除原文件，请在原来的存放位置处理。</p>
+        <p>Excel 分析为只读预览，退出页面即关闭预览，无需到「项目」里删除。退出前请先保存需要的结果。已经另存的文件和应用过的图表外观需分别管理。</p>
       </section>
 
-      <section>
-        <h2><span class="idx">02</span>删除单个项目</h2>
-        <p><strong>操作步骤：</strong></p>
+      <section id="project">
+        <h2>查看、重命名或删除 CSV 项目</h2>
+        <p>打开底部的「项目」，或在工作台的「最近项目」中点「查看全部」。点击项目可重新查看，在「我的」中的「我的数据」可查看本地项目数量和占用空间。</p>
         <ol>
-          <li>进入底部“项目”标签；</li>
-          <li>在目标项目右侧点击“⋯”；</li>
-          <li>选择“删除”；</li>
-          <li>在确认弹窗中点击“<strong>确认删除</strong>”。</li>
+          <li>在项目右侧点「⋯」，核对项目名称。</li>
+          <li>如需改名，选择「重命名」。如需移除，选择「删除」。</li>
+          <li>删除前确认已保留需要的文件，再点「确认删除」。如需保留项目，点「取消」。</li>
         </ol>
-        <p>确认前会看到提示：“删除后该项目的源数据将被移除，且不可恢复。”若选择“取消”，不会发生任何改动。</p>
-        <h3>该操作覆盖什么</h3>
-        <ul>
-          <li>该项目目录下的<strong>全部版本快照</strong>（<code>v-&lt;时间戳&gt;</code>），其中包含 <code>manifest.json</code> 与 <code>source.csv</code>；</li>
-          <li>该项目的 <code>current</code> 指针与项目目录本身；</li>
-          <li>删除后该项目不再出现在项目列表中，也无法再打开或导出。</li>
-        </ul>
-        <p>删除是<strong>不可恢复</strong>的：衡绘不把内容留在回收站、缓存或任何服务器副本中。若删除失败，应用会显示失败原因，
-        而不是静默忽略。</p>
+        <p><strong>删除后无法在衡绘中恢复该项目。</strong>项目中的 CSV 副本和项目记录会一起移除。其他项目、原始文件和应用外的导出文件不受这次操作影响。</p>
       </section>
 
-      <section>
-        <h2><span class="idx">03</span>删除全部数据</h2>
-        <p>有两种方式，效果相同：</p>
-        <ul>
-          <li><strong>卸载应用：</strong>在系统桌面长按图标卸载，或在系统设置的应用管理中卸载；</li>
-          <li><strong>清除应用数据：</strong>系统设置 → 应用和服务 → 衡绘 → 存储 → 清除数据。</li>
-        </ul>
-        <p>这两种操作会移除应用沙箱内的全部项目、源 CSV 副本与本地偏好设置。</p>
+      <section id="appearance">
+        <h2>清除一张图的自定义外观</h2>
+        <p>点「应用」后，衡绘会在本机记住最近 64 张图的外观，包括自定义标题和用于匹配图表的摘要。</p>
+        <p>打开对应图表，进入「外观」，选择「恢复默认」并点「应用」。已经导出的 PNG 不会随外观设置改变。</p>
       </section>
 
-      <section>
-        <h2><span class="idx">04</span>什么不会被上述操作删除</h2>
-        <p>请特别注意以下三类内容，它们不在应用的控制范围内：</p>
-        <table>
-          <thead><tr><th scope="col">内容</th><th scope="col">为什么不会被删除</th><th scope="col">如何处理</th></tr></thead>
-          <tbody>
-            <tr>
-              <td>原始 CSV 文件</td>
-              <td>它位于你导入前存放的位置（如“文件管理”中的下载或文档目录），应用只是读取，未曾移动或删除它</td>
-              <td>在文件管理中自行删除</td>
-            </tr>
-            <tr>
-              <td>已导出的 PNG / SVG / CSV / JSON</td>
-              <td>导出时写在<strong>你选择的目录</strong>，可能已位于公共存储或已分享给其他应用</td>
-              <td>在对应目录或应用中自行删除；已分享出去的副本需向接收方请求删除</td>
-            </tr>
-            <tr>
-              <td>系统备份中的副本</td>
-              <td>若你启用了 HarmonyOS 系统备份或换机迁移，沙箱数据可能随系统备份被处理</td>
-              <td>在系统设置的备份管理中删除对应备份</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section>
-        <h2><span class="idx">05</span>更正与导出</h2>
+      <section id="exports">
+        <h2>管理导出文件和已分享的内容</h2>
         <ul>
-          <li><strong>更正：</strong>项目名称可通过“⋯ → 重命名”修改。数据内容本身以你导入的 CSV 为准，衡绘不会改写你的原始数值；如需修正数据，请修改源文件后重新导入。</li>
-          <li><strong>导出：</strong>任何时候你都可以把当前项目导出为 PNG、SVG、CSV 与清单文件，将数据带到其他工具中。</li>
+          <li><strong>图片、模板和分析文件</strong>　到保存时选定的目录，删除不再需要的 PNG、SVG、Excel 模板、CSV、TXT 或 JSON。图表分页时请一并核对其他页。</li>
+          <li><strong>提示词和选中的文字</strong>　复制后可按系统提供的方式管理剪贴板。隐藏提示词中的列名不影响截图和原表中的文字，请分别检查。</li>
+          <li><strong>交给其他服务的副本</strong>　若你使用了分享、搜索、翻译、问问小艺或外部 AI 工具，请前往相应应用或服务管理记录。已发给他人的文件需要联系接收方处理。</li>
         </ul>
       </section>
 
-      <section>
-        <h2><span class="idx">06</span>未实现的操作与说明</h2>
-        <p>为避免误导，以下操作在衡绘中<strong>不存在</strong>，因为它们所针对的对象也不存在：</p>
-        <ul>
-          <li><strong>账号注销：</strong>应用没有账号体系，无需也不能注册登录，因此没有账号注销入口；</li>
-          <li><strong>云端数据删除申请：</strong>应用不向任何服务器上传数据，开发者侧没有你的数据副本可供删除；</li>
-          <li><strong>隐私开关 / 遥测开关：</strong>不存在可关闭的数据采集项，因为本身没有采集、统计或崩溃上报组件；</li>
-          <li><strong>隐私设置页：</strong>应用内“我的 → 隐私与数据管理”仅为静态说明文字，不含任何数据提交开关。</li>
-        </ul>
-        <p>如果你认为本应存在某项操作而实际没有，请通过下方渠道告知开发者，我们会在后续版本中评估。</p>
+      <section id="device">
+        <h2>清除应用私有数据</h2>
+        <p>卸载衡绘会清除应用私有目录中的项目、外观和偏好设置。操作前请先导出仍需保留的结果。其他位置的原始文件和导出文件需要单独处理。</p>
+        <p>如果你使用了系统备份或换机迁移，相关副本可能仍由系统保留。请在系统设置中查看和管理备份。</p>
+        <p>衡绘没有账号体系，无需注销账号。开发者无法代你访问设备中的项目或恢复已删除的数据。</p>
       </section>
 
-      <section>
-        <h2><span class="idx">07</span>联系开发者</h2>
-        <p>就隐私问题、删除疑问或本页描述与实际行为不一致的情况，请联系：</p>
-        <ul>
-          <li><strong>电子邮件：</strong><a href="mailto:syb13894843523@outlook.com">syb13894843523@outlook.com</a></li>
-          <li><strong>支持页面：</strong><a href="../contact/">联系与支持</a></li>
-        </ul>
-        <p>由于开发者无法访问你设备上的任何数据，涉及具体文件的问题通常需要你自行在设备上操作；
-        我们能提供的是功能说明、缺陷修复与行为核实。</p>
+      <section id="contact">
+        <h2>对处理方式有疑问？</h2>
+        <p>可以在华为应用市场的衡绘评论区留言，或发邮件至 <a href="mailto:syb13894843523@outlook.com">syb13894843523@outlook.com</a>。请勿公开原始表格或个人信息。</p>
+        <p><a href="../contact/#feedback">查看反馈建议 →</a></p>
       </section>
-
     </div>
-
-    <p style="margin:30px 0 0"><a href="../privacy/">← 返回隐私政策</a></p>
   </div>
-
 </main>
 
 <footer class="site">
   <div class="bar">
     <div class="col">
-      <strong>衡绘 Hengraph</strong> · <code>com.sunyubo.sciviz</code><br>
-      本页操作路径均与当前发布版本一致。
+      <strong>衡绘 Hengraph 1.2.0</strong><br>
+      <code>com.sunyubo.sciviz</code>
     </div>
     <div class="col">
       <nav aria-label="页脚导航">
@@ -165,10 +101,8 @@
         <a href="../privacy/">隐私政策</a>
         <a href="../contact/">联系与支持</a>
       </nav>
-      <div style="margin-top:6px">最近更新：<time datetime="2026-10-21">2026-10-21</time></div>
     </div>
   </div>
 </footer>
-
 </body>
 </html>
