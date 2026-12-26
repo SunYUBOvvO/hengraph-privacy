@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>衡绘 Hengraph · Excel 和 CSV 本机绘图分析</title>
-<meta name="description" content="衡绘 HarmonyOS 1.2.0 功能指南。直接导入 Excel 和 CSV，在本机分析、查原行、调整图表外观，保存图表与结论 PNG，准备 AI 提示词。">
+<meta name="description" content="衡绘 HarmonyOS 1.4.0 功能指南。导入 Excel 或 CSV，在本机分析、保存范围项目、核对原表并导出图表与结论。">
 <meta name="theme-color" content="#0e6e6a">
 <link rel="stylesheet" href="./assets/style.css">
 </head>
@@ -12,16 +12,16 @@
 <a class="skip" href="#main">跳至主要内容</a>
 <header class="site">
   <div class="bar">
-    <a class="brand" href="./">
+    <a class="brand" href="./index.html">
       <span class="mark" aria-hidden="true"></span>
       <span class="cn">衡绘</span>
       <span class="en">Hengraph</span>
     </a>
     <nav class="site" aria-label="主导航">
-      <a href="./" aria-current="page">首页</a>
-      <a href="./privacy/">隐私政策</a>
-      <a href="./rights/">隐私权利</a>
-      <a href="./contact/">联系与支持</a>
+      <a href="./index.html" aria-current="page">首页</a>
+      <a href="./privacy/index.html">隐私政策</a>
+      <a href="./rights/index.html">隐私权利</a>
+      <a href="./contact/index.html">联系与支持</a>
     </nav>
   </div>
 </header>
@@ -30,13 +30,13 @@
   <div class="hero">
     <div class="wrap intro">
       <div>
-        <span class="eyebrow">HarmonyOS · 1.2.0 功能指南</span>
+        <span class="eyebrow">HarmonyOS · 1.4.0 功能指南</span>
         <h1>衡绘 Hengraph</h1>
         <p class="sub">把 Excel 和 CSV 变成看得懂的图和结论</p>
-        <p class="intro-copy">在手机或平板上看趋势、比组别、做线性拟合。轻点图中的数据点就能回查记录，调好外观后，把图和结论一起存成 PNG。</p>
+        <p class="intro-copy">在手机或平板上看趋势、比组别、做线性拟合。点选数据查看原始记录，保存项目后，下次可以接着分析。</p>
         <div class="cta-row">
           <a class="btn" href="#start">第一次使用</a>
-          <a class="btn ghost" href="privacy/">阅读隐私政策</a>
+          <a class="btn ghost" href="privacy/index.html">阅读隐私政策</a>
         </div>
       </div>
       <figure class="trace">
@@ -88,7 +88,7 @@
         <div class="card">
           <span class="num">03</span>
           <h3>调外观，保存结果</h3>
-          <p>点「外观」调整标题、配色、透明度和字体。Excel 在图下方保存 PNG，CSV 从「导出图表」保存。长内容会自动分页。</p>
+          <p>在范围分析中点「保存项目」保留当前选择。只需要结果时，可保存图表与结论 PNG。在「专业制图」中还可导出 SVG。</p>
         </div>
       </div>
     </div>
@@ -102,16 +102,16 @@
           <h3>Excel · 切换指标看变化</h3>
           <p>按日期查看静息心率、体重和商品价格，按期次对照本金、利息与余额，或按类别比较销量。多条线路或多个设备的数据可以分组查看。</p>
           <p>衡绘显示有效记录数、最小值、平均值和最大值。部分散点图还会给出相关系数。遇到空白不会直接补零，百分比、币种或日期有歧义时请先核对。</p>
-          <p><strong>Excel 采用只读预览。</strong>离开前请先保存需要的图片或提示词。</p>
+          <p><strong>保存范围项目会复制整份原文件。</strong>即使只选了几行，本机副本仍含未选区域和隐藏内容。若只想保留一部分，请先另做精简副本再导入。</p>
         </div>
         <div>
           <h3>CSV · 做校准与分组比较</h3>
           <p>从内置的「校准拟合」「时序响应」或「分组比较」开始，也可以在「使用帮助」中保存示例 CSV。分析概览可查看各列统计和推荐图表的理由。</p>
           <p>校准图给出拟合直线、斜率、截距和决定系数 R²。可以双指缩放、拖动查读数，保存分析概览或纯图，也可导出 SVG、原始 CSV 和科学元数据。</p>
-          <p><strong>CSV 可以保存为本地项目。</strong>在「项目」中搜索、排序或重新打开。</p>
+          <p><strong>重新打开项目时</strong>，衡绘会在可以核对原件时检查文件内容。原件有变化或无法核对时，可以打开已存副本或重新选择文件。<a href="rights/index.html#project">管理本地项目</a></p>
         </div>
       </div>
-      <p><a href="contact/#files">查看文件格式、大小限制和常见问题 →</a></p>
+      <p><a href="contact/index.html#files">查看文件格式、大小限制和常见问题 →</a></p>
     </div>
   </section>
 
@@ -122,7 +122,7 @@
       <dl class="choices">
         <div><dt>只发文字</dt><dd>解释统计摘要、写结果简介，或列出核对步骤，无需附件。</dd></div>
         <div><dt>加图表</dt><dd>观察曲线转折、散点分布或拟合线时，另附带坐标轴和单位的 PNG。多页图请附上相关页面。</dd></div>
-        <div><dt>加原表</dt><dd>要逐行定位或复算数值，请另附对应的 Excel、CSV 或明细。仅凭截图难以精确复算。</dd></div>
+        <div><dt>加原表</dt><dd>要逐行复算，请只提供必要的明细。分享前请检查其他工作表、隐藏内容和文件名，去掉个人或保密信息。</dd></div>
       </dl>
       <p>衡绘按当前图表、字段和单位在本机组织文字。比如检查还款表时区分本金、利息与余额，分析伏安曲线时核对电压与电流的配对和单位。</p>
       <div class="callout">
@@ -136,9 +136,9 @@
     <div class="wrap">
       <h2>数据与帮助</h2>
       <div class="grid">
-        <a class="card" href="privacy/"><h3>隐私政策 →</h3><p>了解文件读取、计算、存储与分享方式。</p></a>
-        <a class="card" href="rights/"><h3>隐私权利 →</h3><p>删除项目、恢复默认外观、管理已导出的副本。</p></a>
-        <a class="card" href="contact/"><h3>联系与支持 →</h3><p>查看导入要求、常见问题和反馈渠道。</p></a>
+        <a class="card" href="privacy/index.html"><h3>隐私政策 →</h3><p>了解文件读取、计算、存储与分享方式。</p></a>
+        <a class="card" href="rights/index.html"><h3>隐私权利 →</h3><p>删除项目、恢复默认外观、管理已导出的副本。</p></a>
+        <a class="card" href="contact/index.html"><h3>联系与支持 →</h3><p>查看导入要求、常见问题和反馈渠道。</p></a>
       </div>
     </div>
   </section>
@@ -147,14 +147,14 @@
 <footer class="site">
   <div class="bar">
     <div class="col">
-      <strong>衡绘 Hengraph 1.2.0</strong><br>
+      <strong>衡绘 Hengraph 1.4.0</strong><br>
       <code>com.sunyubo.sciviz</code>
     </div>
     <div class="col">
       <nav aria-label="页脚导航">
-        <a href="./privacy/">隐私政策</a>
-        <a href="./rights/">隐私权利</a>
-        <a href="./contact/">联系与支持</a>
+        <a href="./privacy/index.html">隐私政策</a>
+        <a href="./rights/index.html">隐私权利</a>
+        <a href="./contact/index.html">联系与支持</a>
       </nav>
     </div>
   </div>
